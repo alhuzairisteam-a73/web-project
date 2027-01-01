@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DompetKu - Catatan Keuangan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>💰 DompetKu</h1>
+        
+        <div class="saldo-box">
+            <p>Total Saldo Saat Ini</p>
+            <h2 id="totalSaldo">Rp 0</h2>
+            <div class="ringkasan">
+                <div class="masuk">
+                    <span>Pemasukan</span>
+                    <p id="totalMasuk">Rp 0</p>
+                </div>
+                <div class="keluar">
+                    <span>Pengeluaran</span>
+                    <p id="totalKeluar">Rp 0</p>
+                </div>
+            </div>
+        </div>
+
+        <form id="transaksiForm">
+            <input type="text" id="keterangan" placeholder="Keterangan (misal: Gaji, Makan)" required>
+            <input type="number" id="jumlah" placeholder="Jumlah (Rp)" min="1" required>
+            <select id="jenis">
+                <option value="masuk">Pemasukan (+)</option>
+                <option value="keluar">Pengeluaran (-)</option>
+            </select>
+            <button type="submit">Simpan Transaksi</button>
+        </form>
+
+        <h3>Riwayat Transaksi</h3>
+        <ul id="daftarTransaksi"></ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

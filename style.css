@@ -1,0 +1,114 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f1f5f9;
+    display: flex;
+    justify-content: center;
+    padding: 30px 15px;
+}
+
+.container {
+    background: #ffffff;
+    width: 100%;
+    max-width: 450px;
+    padding: 25px;
+    border-radius: 14px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+h1 {
+    text-align: center;
+    color: #0f172a;
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+
+.saldo-box {
+    background: #1e293b;
+    color: white;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.saldo-box h2 {
+    font-size: 28px;
+    margin: 8px 0 15px;
+}
+
+.ringkasan {
+    display: flex;
+    justify-content: space-around;
+    border-top: 1px solid #334155;
+    padding-top: 12px;
+}
+
+.masuk p { color: #4ade80; font-weight: bold; }
+.keluar p { color: #f87171; font-weight: bold; }
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+input, select, button {
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+button {
+    background-color: #0284c7;
+    color: white;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0369a1;
+}
+
+h3 {
+    color: #334155;
+    margin-bottom: 12px;
+    font-size: 18px;
+}
+
+ul {
+    list-style: none;
+}
+
+li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px;
+    background: #f8fafc;
+    border-left: 5px solid #ccc;
+    border-radius: 6px;
+    margin-bottom: 8px;
+}
+
+li.item-masuk { border-left-color: #22c55e; }
+li.item-keluar { border-left-color: #ef4444; }
+
+.hapus-btn {
+    background: #ef4444;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 12px;
+    cursor: pointer;
+    margin-left: 10px;
+}
